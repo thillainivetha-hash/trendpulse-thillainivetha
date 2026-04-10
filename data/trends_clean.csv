@@ -1,0 +1,66 @@
+post_id,title,category,score,num_comments,author,collected_at
+47702196,"Show HN: CSS Studio. Design by hand, code by agent",entertainment,56,44,SirHound,2026-04-09T19:11:58.115263
+47695012,USB for Software Developers: An introduction to writing userspace USB drivers,technology,335,39,WerWolv,2026-04-09T18:41:48.142833
+47687273,Git commands I run before reading any code,technology,2106,454,grepsedawk,2026-04-09T18:41:56.547683
+47689174,MegaTrain: Full Precision Training of 100B+ Parameter LLMs on a Single GPU,technology,312,55,chrsw,2026-04-09T18:42:00.847426
+47700084,"Code Is Cheap Now, and That Changes Everything",technology,18,1,v-mdev,2026-04-09T18:42:03.813625
+47699814,Process Manager for Autonomous AI Agents,technology,53,12,ankitg12,2026-04-09T18:42:15.693831
+47700972,Reallocating $100/Month Claude Code Spend to Zed and OpenRouter,technology,64,74,kisamoto,2026-04-09T18:42:24.805688
+47701971,AI and remote work is a disaster for junior software engineers,technology,7,3,gpi,2026-04-09T18:42:26.726620
+47679121,Project Glasswing: Securing critical software for the AI era,technology,1495,806,Ryan5453,2026-04-09T18:42:27.772926
+47692661,Show HN: TUI-use: Let AI agents control interactive terminal programs,technology,47,37,dreamsome,2026-04-09T18:42:42.220339
+47689319,Show HN: Skrun – Deploy any agent skill as an API,entertainment,56,9,frizull,2026-04-09T19:13:01.594412
+47699090,'There's a lot of desperation': older workers turn to AI training to stay afloat,technology,30,8,Stratoscope,2026-04-09T18:43:03.820750
+47672295,Every GPU That Mattered,technology,328,204,jonbaer,2026-04-09T18:43:09.859715
+47699105,Show HN: Image to Music AI – Turn Any Photo into an Original Soundtrack,entertainment,5,3,airobus,2026-04-09T19:13:33.941101
+47664836,AI helps add 10k more photos to OldNYC,technology,142,50,evakhoury,2026-04-09T18:43:28.476465
+47696210,AMD AI director says Claude Code is becoming dumber and lazier since update,technology,49,14,Logans_Run,2026-04-09T18:43:43.530803
+47673005,We found an undocumented bug in the Apollo 11 guidance computer code,technology,428,199,henrygarner,2026-04-09T18:43:58.699737
+47689550,"LLM plays an 8-bit Commander X16 game using structured ""smart senses""",entertainment,15,0,russellharper,2026-04-09T19:14:08.358365
+47695647,The AI Great Leap Forward,technology,106,51,jodah,2026-04-09T18:44:03.004851
+47696723,Resurrecting a 1992 MUD with Agentic AI,technology,7,0,salt4034,2026-04-09T18:44:06.122717
+47677241,Taste in the age of AI and LLMs,technology,263,206,speckx,2026-04-09T18:44:14.571305
+47660925,Issue: Claude Code is unusable for complex engineering tasks with Feb updates,technology,1333,741,StanAngeloff,2026-04-09T18:44:22.870392
+47655408,Show HN: I built a tiny LLM to demystify how language models work,entertainment,901,134,armanified,2026-04-09T19:14:38.715350
+47641528,Apollo Guidance Computer restoration videos,technology,89,11,mariuz,2026-04-09T18:44:44.367045
+47696336,Show HN: I built a local data lake for AI powered data engineering and analytics,technology,9,4,vpfaiz,2026-04-09T18:44:52.549957
+47629021,Global Physics Photowalk: 2025 winners revealed,science,27,1,ibobev,2026-04-09T19:07:41.184083
+47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,317,90,player_piano,2026-04-09T18:49:40.713915
+47677952,The Blueprint of a North Korean Attack on Open-Source,worldnews,31,11,brene,2026-04-09T18:50:37.866875
+47693799,Food shock is inevitable due to the Iran war,worldnews,13,2,measurablefunc,2026-04-09T18:51:27.706581
+47692291,"Digital Hopes, Real Power: How the Arab Spring Fueled a Global Surveillance Boom",worldnews,12,0,hn_acker,2026-04-09T18:51:56.900632
+47627419,The Axios supply chain attack used individually targeted social engineering,worldnews,47,12,cmitsakis,2026-04-09T18:54:35.009138
+47663743,"Show HN: Moon simulator game, ray-casting",entertainment,46,10,JKCalhoun,2026-04-09T19:12:06.876758
+47672778,Breaking the console: a brief history of video game security,entertainment,95,26,sprado,2026-04-09T19:14:13.369922
+47661065,"The team behind a pro-Iran, Lego-themed viral-video campaign",sports,166,261,tantalor,2026-04-09T18:57:55.372575
+47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,537,163,akyuu,2026-04-09T18:58:29.403113
+47640728,Show HN: A game where you build a GPU,sports,956,187,Jaso1024,2026-04-09T18:58:47.136542
+47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,307,192,keepamovin,2026-04-09T18:58:54.795869
+47637377,LÖVE: 2D Game Framework for Lua,sports,414,217,cl3misch,2026-04-09T18:59:35.650328
+47633676,"Extra usage credit for Pro, Max, and Team plans",sports,64,62,angst,2026-04-09T19:03:49.652607
+47691869,Façade (2005 Video Game),sports,5,0,jjmarr,2026-04-09T19:04:05.102331
+47672190,Ray – OpenSubtitles upcoming auto translating/subtitling video player,sports,3,0,nolok,2026-04-09T19:04:29.857481
+47622717,Study investigates how mass distribution of baseball bat affects performance,science,24,17,Magi604,2026-04-09T19:05:44.741673
+47627217,Running out of disk space in production,science,218,127,romes,2026-04-09T19:06:25.739760
+47650502,Computational Physics (2nd Edition) (2025),science,184,22,teleforce,2026-04-09T19:07:49.488953
+47691409,Reproducibility and robustness of economics and political science research,science,5,0,lamename,2026-04-09T19:09:58.225035
+47629485,A case study in testing with 100+ Claude agents in parallel,science,67,54,thejash,2026-04-09T19:10:28.445488
+47694522,"With Orion still flying, NASA is nearing key decisions about Artemis III",science,9,2,LorenDB,2026-04-09T19:10:39.837464
+47702791,Show HN: 41 years sea surface temperature anomalies,entertainment,28,6,willmeyers,2026-04-09T19:11:58.908604
+47666398,Show HN: A (marginally) useful x86-64 ELF executable in 301 bytes,entertainment,56,16,meribold,2026-04-09T19:12:27.508548
+47696562,Show HN: Is Hormuz open yet?,entertainment,418,179,anonfunction,2026-04-09T19:12:34.701671
+47694036,Show HN: Orange Juice – Small UX improvements that make HN easier to read,entertainment,120,137,latchkey,2026-04-09T19:12:41.125998
+47674606,Show HN: Unicode Steganography,entertainment,53,13,PatrickVuscan,2026-04-09T19:12:49.150431
+47690797,Show HN: Go-Bt: Minimalist Behavior Trees for Go,entertainment,59,9,rvitorper,2026-04-09T19:12:52.824275
+47689165,"Show HN: I pipe free sports streams into Jellyfin – no ads, just HLS",entertainment,104,30,pruz,2026-04-09T19:13:04.059509
+47661038,Show HN: I built a navigation app that displays weather along the route,entertainment,52,23,vkatluri,2026-04-09T19:13:07.341555
+47657204,Show HN: We built a camera only robot vacuum for less than 300$ (Well almost),entertainment,105,57,indraneelpatil,2026-04-09T19:13:08.144532
+47673360,Show HN: Brutalist Concrete Laptop Stand (2024),entertainment,776,233,sam-bee,2026-04-09T19:13:23.330955
+47680309,Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon,entertainment,225,27,MediaSquirrel,2026-04-09T19:13:59.178958
+47691174,Show HN: Explore the Silk Roads through an interactive map,entertainment,47,6,intofarlands,2026-04-09T19:14:04.336936
+47693407,Show HN: 500k+ events/sec transformations for ClickHouse ingestion,entertainment,12,3,super_ar,2026-04-09T19:14:10.873005
+47674027,Show HN: A cartographer's attempt to realistically map Tolkien's world,entertainment,162,31,intofarlands,2026-04-09T19:14:17.454432
+47691313,"Databricks co-founder wins prestigious ACM award, says 'AGI is here already'",entertainment,7,4,salkahfi,2026-04-09T19:14:25.623195
+47666024,Show HN: Ghost Pepper – Local hold-to-talk speech-to-text for macOS,entertainment,464,198,MattHart88,2026-04-09T19:14:26.461335
+47636579,Show HN: Anos – a hand-written ~100KiB microkernel for x86-64 and RISC-V,entertainment,115,32,noone_youknow,2026-04-09T19:14:34.617320
+47673880,Show HN: Pion/handoff – Move WebRTC out of browser and into Go,entertainment,100,17,Sean-Der,2026-04-09T19:14:39.561470
